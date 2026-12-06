@@ -1,0 +1,12 @@
+{
+  "id": "misaligned",
+  "title": "Misaligned fixture course",
+  "objectives": [
+    { "id": "O1", "text": "Identify the subject of a sentence" },
+    { "id": "O2", "text": "Use semicolons between independent clauses" },
+    { "id": "O3", "text": "Never taught anywhere" }
+  ],
+  "units": [
+    { "id": "U1", "title": "Unit", "lessons": ["M1.md", "M2.md"] }
+  ]
+}

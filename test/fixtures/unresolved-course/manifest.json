@@ -1,0 +1,6 @@
+{
+  "id": "unresolved",
+  "title": "Unresolved reference fixture",
+  "objectives": [{ "id": "O1", "text": "Identify the subject of a sentence" }],
+  "units": [{ "id": "U1", "title": "Unit", "lessons": ["R1.md"] }]
+}

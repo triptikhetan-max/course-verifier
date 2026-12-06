@@ -1,0 +1,11 @@
+{
+  "id": "clean",
+  "title": "Clean fixture course",
+  "objectives": [
+    { "id": "O1", "text": "Identify the subject of a sentence" },
+    { "id": "O2", "text": "Choose the verb that agrees with the subject" }
+  ],
+  "units": [
+    { "id": "U1", "title": "Agreement", "lessons": ["L1.md", "L2.json"] }
+  ]
+}

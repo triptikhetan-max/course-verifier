@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "failBelow": 2,
+  "keys": [
+    {
+      "id": "rule-before-example",
+      "question": "Is the rule or idea stated plainly in its own words before any example is given? 3 = stated first and clearly; 0 = never stated, only implied by examples.",
+      "counting": false
+    },
+    {
+      "id": "worked-example-steps",
+      "question": "Does at least one example show the rule applied step by step, so a learner could follow the reasoning? 3 = fully worked; 1 = an example is shown but not worked; 0 = no example",
+      "counting": false
+    },
+    {
+      "id": "retrieval-practice",
+      "question": "Does the lesson make the learner recall or apply the idea, through a practice block or its items, rather than only read? 3 = clear practice tied to the objective; 0 = nothing to do but read.",
+      "counting": false
+    },
+    {
+      "id": "objective-visible",
+      "question": "Could a learner tell from the lesson text alone what they should be able to do afterwards? 3 = the goal is explicit in the text; 0 = the text never says what the lesson is for.",
+      "counting": false
+    },
+    {
+      "id": "example-count",
+      "question": "How many distinct examples of the idea does the lesson give? 0 for none, 1 for one, 2 for two, 3 for three or more",
+      "counting": true
+    }
+  ]
+}

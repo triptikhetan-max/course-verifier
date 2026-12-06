@@ -1,0 +1,24 @@
+{
+  "id": "L2",
+  "title": "Making the verb agree",
+  "objectives": [{ "id": "O2", "text": "Choose the verb that agrees with the subject" }],
+  "prerequisites": ["O1"],
+  "content": [
+    { "kind": "text", "text": "A singular subject takes a singular verb. A plural subject takes a plural verb. The subject decides, not the nearest noun." },
+    { "kind": "example", "text": "\"The box of apples (is/are) heavy.\" The subject is box, which is singular, so the verb is \"is\"." }
+  ],
+  "items": [
+    {
+      "id": "L2.i1",
+      "stem": "The list of names ___ on the desk.",
+      "options": [
+        { "id": "A", "text": "sit" },
+        { "id": "B", "text": "sits" },
+        { "id": "C", "text": "sat" },
+        { "id": "D", "text": "are" }
+      ],
+      "keyId": "B",
+      "objectiveIds": ["O2"]
+    }
+  ]
+}

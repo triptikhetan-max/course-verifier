@@ -1,0 +1,6 @@
+{
+  "id": "bad-items",
+  "title": "Bad items fixture",
+  "objectives": [{ "id": "O1", "text": "Identify the subject of a sentence" }],
+  "units": [{ "id": "U1", "title": "Unit", "lessons": ["B1.md"] }]
+}
